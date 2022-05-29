@@ -7,4 +7,4 @@ PanelStudio is designed to work in a wide variety of software, and the core libr
 Since the way you use PanelStudio highly depends on your particular mod, there is not a simple step-by-step guide on how to use it. For a self-contained example (albeit not a complete utility mod), see the example mods included in this repository.
 
 The tutorial is split into following categories:
-* [Setting up PanelStudio](../Setting_up_PanelStudio)
+* [Setting up PanelStudio](../Setting-up-PanelStudio)
