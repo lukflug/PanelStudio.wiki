@@ -8,3 +8,8 @@ Since the way you use PanelStudio highly depends on your particular mod, there i
 
 The tutorial is split into following articles:
 * [Setting up PanelStudio](Setting-up-PanelStudio)
+* [Creating a simple ClickGUI](Creating-a-simple-ClickGUI)
+* [Creating an HUD](Creating-an-HUD)
+* [Themes](Themes)
+* [Layouts](layouts)
+* [Widgets](widgets)
