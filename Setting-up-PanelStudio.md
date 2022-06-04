@@ -125,3 +125,6 @@ reobf {
 }
 ```
 You may already be using `shadowJar` in other ways, so you may want to adapt the above recipes, in order to make it more compatible with your existing `build.gradle` file. After you are finished, you should be able to reload Gradle in your IDE of choice, and be able to use PanelStudio classes without any compile time error.
+
+## Conclusion
+If everything works and you are properly able to use PanelStudio methods and classes, and it compiles and runs correctly in your development environment and the Minecraft launcher, congratulations! You have finished the hardest part.
