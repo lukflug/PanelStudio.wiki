@@ -3,7 +3,7 @@ To make a ClickGUI, you need to first describe the structure of your utility mod
 
 PanelStudio models the client structure as a hierarchy. At the top of the hierarchy is the `IClient` interface. All lower nodes implement the interface `ILabeled`, which represent an object with a name, optional description, which is either visible or invisible at any given time (this means any category, module, and setting can be hidden from the GUI at any point).
 
-`IClient` itself is essentially a list of `ICategory` implementations. `ICategory` is an `ILabeled` with a list of `IModule` implementations. Utility mods typically implement module categories as an enum.
+`IClient` itself is essentially a list of `ICategory` implementations. `ICategory` is an `ILabeled` with a list of `IModule` implementations. Utility mods typically implement module categories as an enum. A way this could be implemented would be:
 ```java
 public enum Category implements ICategory {
 	COMBAT("Combat"),EXPLOITS("Exploits"),HUD("HUD"),MISCELLANEOUS("Miscellaneous"),MOVEMENT("Movement"),OTHER("Other"),RENDER("Render"),WORLD("World");
@@ -33,3 +33,5 @@ public class Client implements IClient {
 	}
 }
 ```
+
+A module consists of a list of `ISetting` implementations.
