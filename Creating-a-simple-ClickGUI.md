@@ -175,3 +175,10 @@ public class ClickGUI extends MinecraftGUI {
 ```
 
 You are now essentially done! You should now have an (almost) completely functional GUI. To enter the GUI, call the `enterGUI` method of your `ClickGUI` instance.
+
+## Saving panel configuration
+Sometimes it might be desirable to store the position of individual panels and whether they are open or not in a file, so that when a user closes the game and opens it again later, the panels are in the same position and state. PanelStudio faclitates this with a couple of interfaces and methods.
+* `IPanelConfig`: describes how to load/store the state of an individual panel. The state consists of "position", "size", and "state". "state" is an arbitrary boolean value, but usually describes whether a panel is open or collapsed.
+* `IConfigList`: aggregrates the set of all `IPanelConfig`. Methods are: `begin` (to start loading/saving), `end` (to stop loading/saving), `addPanel` register a new `IPanelConfig` (intended for saving), `getPanel` acquire a existing `IPanelLoading` (intended for loading).
+
+In parituclar you can pass the `IConfigList` to the `loadConfig` and `saveConfig` methods of your `ClickGUI` instance to perform loading/saving.
