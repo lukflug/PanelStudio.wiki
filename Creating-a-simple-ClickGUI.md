@@ -181,4 +181,4 @@ Sometimes it might be desirable to store the position of individual panels and w
 * `IPanelConfig`: describes how to load/store the state of an individual panel. The state consists of "position", "size", and "state". "state" is an arbitrary boolean value, but usually describes whether a panel is open or collapsed.
 * `IConfigList`: aggregrates the set of all `IPanelConfig`. Methods are: `begin` (to start loading/saving), `end` (to stop loading/saving), `addPanel` register a new `IPanelConfig` (intended for saving), `getPanel` acquire a existing `IPanelLoading` (intended for loading).
 
-In parituclar you can pass the `IConfigList` to the `loadConfig` and `saveConfig` methods of your `ClickGUI` instance to perform loading/saving.
+In particular you can pass the `IConfigList` to the `loadConfig` and `saveConfig` methods of your `ClickGUI` instance to perform loading/saving.
