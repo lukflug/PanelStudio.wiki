@@ -101,8 +101,8 @@ configurations {
 dependencies {
 	// other dependencies here
 	// make sure to replace the version number by the newest version
-	shadow "com.lukflug:panelstudio:0.2.1"
-	extract "com.lukflug:panelstudio-mc16-forge:0.2.0"
+	shadow "com.lukflug:panelstudio:0.2.4"
+	extract "com.lukflug:panelstudio-mc16-forge:0.2.4"
 }
 
 task extract (type:Copy) {
@@ -117,7 +117,7 @@ compileJava.finalizedBy("extract")
 shadowJar {
 	classifier = ""
 	configurations = [project.configurations.shadow]
-	relocate "com.lukflug.panelstudio","com.lukflug.panelstudio_0_2_1"
+	relocate "com.lukflug.panelstudio","com.lukflug.panelstudio_0_2_4"
 }
 
 reobf {
