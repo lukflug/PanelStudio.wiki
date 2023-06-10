@@ -18,9 +18,9 @@ repositories {
 dependencies {
 	// other dependencies here
 	// make sure to replace the version number by the newest version
-	implementation "com.lukflug:panelstudio:0.2.1" // you may want to replace "implementation" by "shadow" (see next section)
+	implementation "com.lukflug:panelstudio:0.2.4" // you may want to replace "implementation" by "shadow" (see next section)
 	// replace mc12 by mc8-fabric, mc8-forge, mc12, mc16-fabric, mc16-forge, mc17 depending on the Minecraft version you are using
-	implementation "com.lukflug:panelstudio-mc12:0.2.0" // you may want to replace "implementation" by "shadow" (see next section)
+	implementation "com.lukflug:panelstudio-mc12:0.2.4" // you may want to replace "implementation" by "shadow" (see next section)
 }
 
 // [...]
@@ -42,9 +42,9 @@ configurations {
 dependencies {
 	// other dependencies here
 	// make sure to replace the version number by the newest version
-	shadow "com.lukflug:panelstudio:0.2.1"
+	shadow "com.lukflug:panelstudio:0.2.4"
 	// replace mc12 by mc8-fabric, mc8-forge, mc12, mc16-fabric, mc16-forge, mc17 depending on the Minecraft version you are using
-	shadow "com.lukflug:panelstudio-mc12:0.2.0"
+	shadow "com.lukflug:panelstudio-mc12:0.2.4"
 }
 
 // [...]
